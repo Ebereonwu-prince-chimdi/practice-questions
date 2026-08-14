@@ -20,7 +20,7 @@ import { useState } from "react";
       <div className="flex flex-row gap-12">
         <button
           onClick={() => decreaseNumber()}
-          className="size-12 bg-red-600 text-2xl text-white">
+          className="size-12 bg-fuchsia-900 text-2xl text-white">
           -
         </button>
 
@@ -28,7 +28,7 @@ import { useState } from "react";
 
         <button
           onClick={() => increaseNumber()}
-          className="size-12 bg-green-600 text-2xl text-white">
+          className="size-12 bg-fuchsia-900 text-2xl text-white">
           +
         </button>
       </div>
